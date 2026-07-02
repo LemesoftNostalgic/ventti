@@ -7,6 +7,8 @@ an CPU-optimized ik_llama.cpp in an Intel Core Ultra 7 laptop, 32GB RAM.
 
 The output token speed was approximately 13 tok/s.
 
+[Link to the Game](https://lemesoftnostalgic.github.io/ventti/blackjack.html)
+
 ## Prompt used
 
 Please create a single-html page of the well-known twenty-one card game.
